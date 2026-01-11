@@ -6,33 +6,33 @@ import { useRouter } from "next/navigation";
 
 export const cartList = [
   {
-    name: "SportsOn Product 1",
+    name: "SportsOn Slowlivin",
     category: "Running",
-    price: 450000,
+    price: 119000,
     qty: 2,
     imgUrl: "product-1.png",
   },
   {
-    name: "SportsOn Product 2",
+    name: "SportsOn Nikeman",
     category: "Running",
-    price: 250000,
+    price: 550000,
     qty: 3,
-    imgUrl: "product-1.png",
+    imgUrl: "product-5.png",
   },
-  // {
-  //   name: "SportsOn Product 3",
-  //   category: "Running",
-  //   price: 230000,
-  //   qty: 1,
-  //   imgUrl: "product-3.png",
-  // },
-  // {
-  //   name: "SportsOn Product 4",
-  //   category: "Running",
-  //   price: 530000,
-  //   qty: 1,
-  //   imgUrl: "product-4.png",
-  // },
+  {
+    name: "SportsOn Rockets Tennis",
+    category: "Tennis",
+    price: 999000,
+    qty: 1,
+    imgUrl: "product-2.png",
+  },
+  {
+    name: "SportsOn HyperSoccer v2",
+    category: "Footbal",
+    price: 530000,
+    qty: 1,
+    imgUrl: "product-4.png",
+  },
 ];
 
 const CartPopup = () => {
