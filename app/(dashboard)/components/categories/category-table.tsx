@@ -6,12 +6,12 @@ const categoryData = [
   {
     name: "Running",
     imageUrl: "/images/categories/category-running.png",
-    description: "lorem ipsum ",
+    description: "Running(Berlari)" ,
   },
   {
     name: "Football",
     imageUrl: "/images/categories/category-football.png",
-    description: "lorem ipsum ",
+    description: "Footbal(Sepak Bola)",
   },
 ];
 

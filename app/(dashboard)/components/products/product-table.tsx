@@ -4,24 +4,24 @@ import { FiEdit2, FiTrash2 } from "react-icons/fi";
 
 const productData = [
   {
-    name: "SportOn Product 1",
+    name: "SportOn BlackMagic",
     imageUrl: "/images/products/product-1.png",
     category: "Running",
-    price: 289000,
+    price: 194000,
     stock: 3,
   },
   {
-    name: "SportOn Product 2",
-    imageUrl: "/images/products/product-2.png",
+    name: "SportOn HyperBlast Shoes v2",
+    imageUrl: "/images/products/product-3.png",
     category: "Running",
-    price: 229000,
+    price: 568000,
     stock: 5,
   },
   {
-    name: "SportOn Product 3",
-    imageUrl: "/images/products/product-3.png",
-    category: "Running",
-    price: 350000,
+    name: "SportOn  HyperSoccer v2",
+    imageUrl: "/images/products/product-4.png",
+    category: "Football",
+    price: 765000,
     stock: 10,
   },
 ];

@@ -1,25 +1,25 @@
 import priceFormatter from "@/app/utils/price-formatter";
-import { FiEdit2, FiEye, FiTrash2 } from "react-icons/fi";
+import { FiEye } from "react-icons/fi";
 
 const transactionData = [
   {
-    date: "23/02/2026 19:32",
-    customer: "John Doe",
-    contact: "+123123123 ",
+    date: "29/02/2026 19:32",
+    customer: "Johh Wick",
+    contact: "+62037297 ",
     total: 1500000,
     status: "pending",
   },
   {
     date: "23/02/2026 19:32",
-    customer: "John Doe 2",
+    customer: "Angel",
     contact: "+123123123 ",
     total: 2500000,
     status: "rejected",
   },
   {
     date: "23/02/2026 19:32",
-    customer: "John Doe 3",
-    contact: "+123123123 ",
+    customer: "John Cena",
+    contact: "+629769218 ",
     total: 1000000,
     status: "paid",
   },
